@@ -1,0 +1,9 @@
+import "dotenv/config";
+export declare const env: {
+    NODE_ENV: "development" | "production" | "test";
+    PORT: number;
+    DATABASE_URL: string;
+    OPENAI_API_KEY: string;
+    OPENAI_MODEL: string;
+};
+//# sourceMappingURL=env.d.ts.map
